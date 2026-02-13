@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    width: 1,920px
+}
+
+.trends {
+    display: flex;
+    gap: 100px;
+
+}
+
+.brands {
+    display: flex;
+    padding-left: 13vw;
+    gap: 70px;
+    padding-top: 7vw;
+    width: 1800px;
+    height: 4, 7px;
+}
+
+.kerakli {
+    width: 200px;
+    height: 70px;
+
+}
+
+.table {
+    width: 1, 200px;
+    height: 374px;
+    padding-left: 18vw;
+    padding-top: 5vw;
+
+}
+
+.use-of-list {
+    display: flex;
+    padding-left: 20vw;
+    gap: 130px;
+    padding-top: 7vw;
+}
+
+.use-of-list p {
+    font-size: 22px;
+    padding-top: 1.5vw;
+    font-weight: 400;
+}
+
+.design {
+    display: flex;
+    padding-left: 20vw;
+    padding-top: 7vw;
+    gap: 3vw;
+}
+
+.we-love {
+    padding-top: 3vw;
+
+}
+
+.nimadir {
+    padding-top: 0.7rem;
+    padding-bottom: 0.7rem;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    width: fit-content;
+    border-radius: 10px;
+    background: #292F36;
+    margin-top: 1vw;
+    color: white;
+    font-size: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+}
+
+
+.numbers-list {
+    padding-top: 8vw;
+    justify-content: center;
+    display: flex;
+    gap: 7vw;
+    background-color: #F4F0EC;
+    margin-top: 7vw;
+    height: 350px;
+    width: 100%;
+    
+
+
+}
+
+.numbers1 {
+    display: flex;
+    gap: 130px;
+    
+    
+}
+
+.numbers1 h2 {
+    color: #CDA274;
+    font-size: 50px;
+    padding-left: 1vw;
+}
+
+.numbers2 {
+
+    display: flex;
+    gap: 130px;
+}
+
+.numbers2 h2 {
+    color: #CDA274;
+    font-size: 50px;
+    padding-left: 1vw;
+}
+.numbers-list p{
+    padding-top: 1vw;
+    font-size: 22px;
+
+}
+.lineee{
+    border: 1px solid;
+    width: 130px;
+    height: 0px;
+    transform: rotate(90deg);
+    margin-top: 2vw;
+    color: #CDA274;
+}
+.lineee2{
+    border: 1px solid;
+    width: 130px;
+    height: 0px;
+    transform: rotate(90deg);
+    margin-top: 2vw;
+    color: #CDA274;
+}
+.lineee3{
+    border: 1px solid;
+    width: 130px;
+    height: 0px;
+    transform: rotate(90deg);
+    margin-top: 2vw;
+    color: #CDA274;
+}
